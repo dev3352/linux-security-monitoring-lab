@@ -60,4 +60,4 @@ soc-lab/
 This project uses manual Linux monitoring and investigation techniques. Wazuh SIEM integration, centralized log collection, and automated alerting have not been configured.
 
 ## Disclaimer
-This is a beginner educational security monitoring lab conducted in a controlled local environment.
+This project was created for educational purposes in a controlled lab environment. The SSH login attempt was intentionally generated for security monitoring practice.
