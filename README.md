@@ -33,16 +33,15 @@ The practical work focuses on SSH authentication log analysis and manual File In
 - Used `sha256sum -c` to identify the checksum mismatch.
 
 ## Project Structure
-
-```text
-soc-lab/
+linux-security-monitoring-lab/
 ├── README.md
 ├── ssh-investigation-report.txt
 └── fim/
     ├── baseline.sha256
     ├── fim-report.txt
     └── testfile.txt
-```
+
+
 
 ## Key Findings
 - Successfully identified a controlled invalid SSH username attempt.
