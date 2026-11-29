@@ -1,0 +1,33 @@
+LINUX FILE INTEGRITY MONITORING (FIM) REPORT
+
+Project: Linux Security Monitoring Lab
+Tool Used: SHA-256 checksum
+Environment: Kali Linux
+
+1. Objective
+To detect unauthorized changes in a monitored file using SHA-256 checksums.
+
+2. Test File
+/home/dev/soc-lab/fim/testfile.txt
+
+3. Baseline
+The original SHA-256 checksum was saved in baseline.sha256.
+
+4. Modification Test
+Added the following text to the test file:
+Unauthorized change detected
+
+5. Verification
+Command:
+sha256sum -c ~/soc-lab/fim/baseline.sha256
+
+Result:
+FAILED
+
+6. Conclusion
+The SHA-256 checksum changed after file modification.
+The mismatch successfully detected the file change.
+
+Note:
+This was a manual FIM practical.
+No automated Wazuh alerting was configured.

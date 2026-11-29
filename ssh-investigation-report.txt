@@ -1,0 +1,40 @@
+LINUX SSH SECURITY INVESTIGATION REPORT
+
+Project: Linux Security Monitoring Lab
+Environment: Kali Linux
+Log Source: systemd journal
+Service: OpenSSH
+
+1. Objective
+To investigate SSH authentication activity and identify invalid login attempts.
+
+2. Log Investigation
+Command:
+sudo journalctl -u ssh --since today
+
+3. Suspicious Activity Found
+Event: Invalid username attempt
+Username: invaliduser
+Source IP: 127.0.0.1
+Source Port: 48680
+Destination Port: 22
+
+4. Investigation Result
+The invalid username attempt originated from localhost.
+This was a controlled test performed during the lab.
+
+5. Successful Login Investigation
+Command:
+sudo journalctl -u ssh --since today | grep -i 'accepted'
+
+Result:
+No matching successful authentication entries found.
+
+6. Conclusion
+SSH logs were successfully investigated.
+An invalid username attempt was identified.
+No successful authentication entry was found in the searched logs.
+
+Note:
+This was a manual Linux log investigation.
+No automated SIEM alerting was configured.
